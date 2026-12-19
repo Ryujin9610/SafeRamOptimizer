@@ -1,0 +1,20 @@
+{
+  "MonitoringIntervalSeconds": 300,
+  "HistorySamples": 72,
+  "EnableCgroupMonitoring": true,
+  "CgroupPath": "/sys/fs/cgroup",
+  "EnableMemoryAlerts": true,
+  "MemoryWarningPercent": 85,
+  "SwapWarningPercent": 80,
+  "AlertCooldownMinutes": 30,
+  "EnableLeakDetection": true,
+  "LeakSamples": 6,
+  "LeakGrowthPercent": 20,
+  "EnableAutomaticGC": false,
+  "MaintenanceIntervalMinutes": 60,
+  "AutomaticGCThresholdMB": 1024,
+  "AllowAutomaticFullGC": false,
+  "FullGCCooldownMinutes": 60,
+  "EnableEntityMonitoring": true,
+  "LogSamples": true
+}
