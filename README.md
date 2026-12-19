@@ -75,3 +75,7 @@ oxide.grant group admin saferamoptimizer.optimize
 - Alert logic covers configured RAM/swap percentages and managed growth; it does not independently alert on PSI or increments in cgroup event counters.
 
 See [CHANGELOG.md](CHANGELOG.md) for version history.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
