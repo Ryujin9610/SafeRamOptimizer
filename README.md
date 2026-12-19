@@ -2,9 +2,9 @@
 
 Conservative RAM monitoring and optional garbage collection for Rust dedicated servers running Oxide/uMod, with Linux cgroup v2 diagnostics for Docker and Pterodactyl.
 
-**Warning:** This project was made with AI assistance. Review and verify the code before use.
-
 Current version: **2.0.0**
+
+**Warning:** This project was made with AI assistance. Review and verify the code before use.
 
 ## Features
 
